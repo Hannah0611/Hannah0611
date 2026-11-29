@@ -13,5 +13,5 @@
 - [Project name](link) — short description
 
 ## How to Reach Me
-- Email: [your email]
+- Email:hannahwanjiku0611@gmail.com
 - LinkedIn: [your LinkedIn profile link]
