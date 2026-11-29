@@ -1,17 +1,18 @@
 # Hi, I'm Hannah Wanjiku
 
 ## About Me
-- I'm currently learning programming, e.g., "Computer Science at University of Nairobi"].
-- I'm interested in [your interests, e.g., "AI, web development, and data science"].
-- I'm looking to collaborate on [e.g., "beginner-friendly open source projects"].
+- I'm currently learning programming, "Computer science at Mahanaim college"].
+- I'm interested in "AI, web development, and data science.
+- I'm looking to collaborate on, "beginner-friendly open source projects.
 
 ## Skills I'm Building
 - Git and GitHub
-- [Add others, e.g., "Python", "HTML/CSS", "Machine Learning"]
+- "Python", "HTML/CSS", "Machine Learning"
 
 ## Current Projects
-- [Project name](link) — short description
+- prime basket website,  a website for purchasing groceries
+- rentals website, where by tenants login in the website to search for vacant houses
 
 ## How to Reach Me
 - Email:hannahwanjiku0611@gmail.com
-- LinkedIn: [your LinkedIn profile link]
+- LinkedIn: Hannah Wanjiku
