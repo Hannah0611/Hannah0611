@@ -11,8 +11,6 @@ I'm currently strengthening my skills through hands-on projects, collaborative d
 
 ## Career Roadmap
 
-| Area 
-|---|---|
 | JavaScript Fundamentals 
 | HTML & CSS | completed 
 | Responsive Web Design 
