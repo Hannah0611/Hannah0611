@@ -14,9 +14,9 @@ I'm currently strengthening my skills through hands-on projects, collaborative d
 | Area | Progress |
 |---|---|
 | JavaScript Fundamentals | Completed |
-| HTML & CSS | In Progress |
-| Responsive Web Design | In Progress |
-| Node.js & Express.js | In Progress |
+| HTML & CSS | completed |
+| Responsive Web Design | completed |
+| Node.js & Express.js | completed |
 | RESTful API Development | In Progress |
 | MongoDB & Database Management | Learning |
 | Authentication (bcrypt & JWT) | Learning |
