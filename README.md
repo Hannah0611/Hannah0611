@@ -83,7 +83,6 @@ I'm open to learning opportunities, collaborative projects, mentorship, internsh
 
 **GitHub:**https://github.com/Hannah0611
 
-Email: hannahwanjiku0611@gmail.com
 
 
 *Learning continuously. Building consistently. Growing through every line of code.*
