@@ -36,4 +36,4 @@ Focused on JavaScript, Node.js and REST APIs
 
 ## Contact
 Email: hannahwanjiku0611@gmail.com
-Location: Nairobi, Kenya
+
