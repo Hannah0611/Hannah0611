@@ -11,16 +11,16 @@ I'm currently strengthening my skills through hands-on projects, collaborative d
 
 ## Career Roadmap
 
-| Area | Progress |
+| Area 
 |---|---|
-| JavaScript Fundamentals | Completed |
-| HTML & CSS | completed |
-| Responsive Web Design | completed |
-| Node.js & Express.js | completed |
-| RESTful API Development | In Progress |
-| MongoDB & Database Management | Learning |
-| Authentication (bcrypt & JWT) | Learning |
-| Git & GitHub Collaboration | Learning |
+| JavaScript Fundamentals 
+| HTML & CSS | completed 
+| Responsive Web Design 
+| Node.js & Express.js 
+| RESTful API Development 
+| MongoDB & Database Management 
+| Authentication (bcrypt & JWT) 
+| Git & GitHub Collaboration
 
 **Career Goal:** Secure a Junior Developer opportunity and grow into a skilled Full-Stack Software Engineer.
 
@@ -83,10 +83,9 @@ I'm open to learning opportunities, collaborative projects, mentorship, internsh
 
 **Email:** hannahwanjiku0611@gmail.com
 
-**GitHub:** [Add your GitHub profile link]
+**GitHub:**https://github.com/Hannah0611
 
-**LinkedIn:** [Add your LinkedIn profile link]
+Email: hannahwanjiku0611@gmail.com
 
----
 
 *Learning continuously. Building consistently. Growing through every line of code.*
