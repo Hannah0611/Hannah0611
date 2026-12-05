@@ -1,6 +1,7 @@
 # Hannah Wanjiku - Portfolio
 
 ## Profession
+Am an enterprenuer, A medical student and also an
 Aspiring Junior Web Developer
 Focused on JavaScript, Node.js and REST APIs
 
