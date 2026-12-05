@@ -35,5 +35,5 @@ Focused on JavaScript, Node.js and REST APIs
 - Protected routes check token, return 401 if missing
 
 ## Contact
-GitHub: @Hannah0611
+Email: hannahwanjiku0611@gmail.com
 Location: Nairobi, Kenya
