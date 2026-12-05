@@ -22,4 +22,4 @@ Junior Developer learning JavaScript, Node.js and GitHub.
 - Protected routes return 401 if token is missing
 
 ## Contact
-GitHub: @Hannah0611
+Email: hannahwanjiku0611@gmail.com(hannahwanjiku0611@gmail.com)
