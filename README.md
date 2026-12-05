@@ -1,18 +1,25 @@
-# Hi, I'm Hannah Wanjiku
+# Hannah Wanjiku - Portfolio
 
 ## About Me
-- I'm currently learning programming, "Computer science at Mahanaim college"].
-- I'm interested in "AI, web development, and data science.
-- I'm looking to collaborate on, "beginner-friendly open source projects.
+Junior Developer learning JavaScript, Node.js and GitHub.
 
-## Skills I'm Building
-- Git and GitHub
-- "Python", "HTML/CSS", "Machine Learning"
+## Projects
+- prime-basket-website - HTML, CSS, JavaScript
+- lesson-8 - JavaScript practice
+- wecanweb - Web project
+- yf-s12-communityhub - Team project
 
-## Current Projects
-- prime basket website,  a website for purchasing groceries
-- rentals website, where by tenants login in the website to search for vacant houses
+## What I Am Learning
+- JavaScript (functions, arrays, objects)
+- Node.js and Express APIs
+- MongoDB
+- Authentication with bcrypt and JWT
+- Git and GitHub (branches, issues, pull requests)
 
-## How to Reach Me
-- Email:hannahwanjiku0611@gmail.com
-- LinkedIn: Hannah Wanjiku
+## Auth API - Slice 4
+- POST /register - creates user, hashes password with bcrypt
+- POST /login - checks password, returns JWT token
+- Protected routes return 401 if token is missing
+
+## Contact
+GitHub: @Hannah0611
